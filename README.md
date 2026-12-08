@@ -28,4 +28,4 @@ By aggregating and processing high-frequency data from major crypto derivatives 
 Ready to start monitoring the derivatives market? Get the latest version of the application from the releases page:
 
 👉 **[Download from Releases](../../releases)**
-                                                                 
+                                                                  
